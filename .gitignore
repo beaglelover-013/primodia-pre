@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 node_modules/
 .pnpm-store/
 .pnpm/
@@ -5,3 +6,18 @@ node_modules/
 .cache/
 *.log
 dist/**/*.map
+=======
+node_modules
+
+.DS_Store
+Thumbs.db
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+auto-imports.d.ts
+components.d.ts
+>>>>>>> dad016e2cc207bf2c1b828b30b83f1a7d13469fb
